@@ -59,9 +59,9 @@ Y-intercept: None
 X-intercept: 3
 ```
 
-## How this was built
+## Rewrite note
 
-My first version asked for a formula such as `2*x+3` and evaluated it with `eval`, which is unsafe because it can run any code typed into it. I replaced it with the two-point approach. The two-point idea and the structure of the checks were suggested to me by Claude, an AI assistant; I typed the program out and adapted the messages.
+My first version asked for a formula such as `2*x+3` and evaluated it with `eval`, which is unsafe because it can run any code typed into it. I replaced it with the two-point approach.
 
 ## Known limitations and possible improvements
 
