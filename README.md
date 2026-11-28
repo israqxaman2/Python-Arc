@@ -31,6 +31,7 @@ Each project links to its own folder and README.
 | [Area and Perimeter Calculator](beginner/area-perimeter-calculator/) | Beginner | Menus, conditionals, input validation, formulas | Command-line calculator for the area and perimeter (or circumference) of a circle, triangle or rectangle. |
 | [Even or Odd Checker](beginner/even-or-odd-checker/) | Beginner | Modulo operator, conditionals, user input | Command-line program that tells whether a number is even, odd, or not a whole number. |
 | [Weekly Pay Calculator](beginner/pay-calculator/) | Beginner | Conditionals, user input, f-strings | Command-line calculator that works out regular pay, overtime, tax and take-home pay from hours worked and an hourly rate. |
+| [Straight Line Calculator](beginner/straight-line-calculator/) | Beginner | Conditionals, edge cases, formulas | Command-line program that finds the slope, y-intercept and x-intercept of a line from two points, including vertical and horizontal lines. |
 
 ## Skills & Concepts
 
@@ -40,6 +41,7 @@ This section lists only concepts that are demonstrated by a project in this repo
 - **Strings:** concatenation, f-strings, indexing and slicing, basic methods (`lower()`, `strip()`)
 - **Control flow:** `if` / `elif` / `else`, nested conditions
 - **Input validation:** rejecting invalid values with conditions
+- **Edge cases:** checking special cases (such as a vertical line) before dividing
 - **Formatted output:** f-strings and number formatting
 
 ## Repository Structure
