@@ -32,14 +32,16 @@ Each project links to its own folder and README.
 | [Even or Odd Checker](beginner/even-or-odd-checker/) | Beginner | Modulo operator, conditionals, user input | Command-line program that tells whether a number is even, odd, or not a whole number. |
 | [Weekly Pay Calculator](beginner/pay-calculator/) | Beginner | Conditionals, user input, f-strings | Command-line calculator that works out regular pay, overtime, tax and take-home pay from hours worked and an hourly rate. |
 | [Straight Line Calculator](beginner/straight-line-calculator/) | Beginner | Conditionals, edge cases, formulas | Command-line program that finds the slope, y-intercept and x-intercept of a line from two points, including vertical and horizontal lines. |
+| [Kilogram and Pound Weight Converter](beginner/kg-lb-weight-converter/) | Beginner | Loops, menus, unit conversion | Command-line menu program that converts weights between kilograms and pounds, one at a time or from a comma-separated list. |
 
 ## Skills & Concepts
 
 This section lists only concepts that are demonstrated by a project in this repository. It will grow as the projects do.
 
 - **Python fundamentals:** variables, user input, type conversion, arithmetic, modulo operator
-- **Strings:** concatenation, f-strings, indexing and slicing, basic methods (`lower()`, `strip()`)
+- **Strings:** concatenation, f-strings, indexing and slicing, basic methods (`lower()`, `strip()`, `split()`, `upper()`)
 - **Control flow:** `if` / `elif` / `else`, nested conditions
+- **Loops:** `while` loop with `break` and `continue`, `for` loop with `range()`
 - **Input validation:** rejecting invalid values with conditions
 - **Edge cases:** checking special cases (such as a vertical line) before dividing
 - **Formatted output:** f-strings and number formatting
