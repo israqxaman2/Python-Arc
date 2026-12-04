@@ -35,6 +35,7 @@ Each project links to its own folder and README.
 | [Kilogram and Pound Weight Converter](beginner/kg-lb-weight-converter/) | Beginner | Loops, menus, unit conversion | Command-line menu program that converts weights between kilograms and pounds, one at a time or from a comma-separated list. |
 | [Number Guessing Game](beginner/number-guessing-game/) | Beginner | Random numbers, nested loops, input validation, state | Command-line game where you guess a secret number from 1 to 100 in 7 attempts, with play again and a best score across rounds. |
 | [Simple Calculator](beginner/simple-calculator/) | Beginner | Menus, `while` loop, `match` / `case`, zero checks | Command-line calculator with a menu for addition, subtraction, multiplication, division and remainder that runs until you quit. |
+| [Random Password Generator](beginner/random-password-generator/) | Beginner | `random.choice()`, `for` loop, string building, input validation | Command-line program that generates a random password of a chosen length, with optional numbers and symbols, until you quit. |
 
 ## Skills & Concepts
 
@@ -45,7 +46,7 @@ This section lists only concepts that are demonstrated by a project in this repo
 - **Control flow:** `if` / `elif` / `else`, nested conditions, `match` / `case`
 - **Loops:** `while` loop with `break` and `continue`, nested loops, `for` loop with `range()`
 - **Input validation:** rejecting invalid values with conditions, checking with `isdigit()` before converting
-- **Random numbers:** `random.randint()`
+- **Random numbers:** `random.randint()`, `random.choice()`
 - **Program state:** counters, flags, and a value kept across rounds
 - **Edge cases:** checking special cases (such as a vertical line or a zero divisor) before dividing
 - **Formatted output:** f-strings and number formatting
