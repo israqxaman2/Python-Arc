@@ -36,6 +36,7 @@ Each project links to its own folder and README.
 | [Number Guessing Game](beginner/number-guessing-game/) | Beginner | Random numbers, nested loops, input validation, state | Command-line game where you guess a secret number from 1 to 100 in 7 attempts, with play again and a best score across rounds. |
 | [Simple Calculator](beginner/simple-calculator/) | Beginner | Menus, `while` loop, `match` / `case`, zero checks | Command-line calculator with a menu for addition, subtraction, multiplication, division and remainder that runs until you quit. |
 | [Random Password Generator](beginner/random-password-generator/) | Beginner | `random.choice()`, `for` loop, string building, input validation | Command-line program that generates a random password of a chosen length, with optional numbers and symbols, until you quit. |
+| [Quiz Game](beginner/quiz-game/) | Beginner | Dictionaries, `for` loop, score counting, percentages | Command-line quiz that asks five questions, checks each answer, and ends with a score, a percentage and a message. |
 
 ## Skills & Concepts
 
@@ -48,6 +49,7 @@ This section lists only concepts that are demonstrated by a project in this repo
 - **Input validation:** rejecting invalid values with conditions, checking with `isdigit()` before converting
 - **Random numbers:** `random.randint()`, `random.choice()`
 - **Program state:** counters, flags, and a value kept across rounds
+- **Dictionaries:** storing question and answer pairs and looping over them with `.items()`
 - **Edge cases:** checking special cases (such as a vertical line or a zero divisor) before dividing
 - **Formatted output:** f-strings and number formatting
 
