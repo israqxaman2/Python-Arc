@@ -37,6 +37,7 @@ Each project links to its own folder and README.
 | [Simple Calculator](beginner/simple-calculator/) | Beginner | Menus, `while` loop, `match` / `case`, zero checks | Command-line calculator with a menu for addition, subtraction, multiplication, division and remainder that runs until you quit. |
 | [Random Password Generator](beginner/random-password-generator/) | Beginner | `random.choice()`, `for` loop, string building, input validation | Command-line program that generates a random password of a chosen length, with optional numbers and symbols, until you quit. |
 | [Quiz Game](beginner/quiz-game/) | Beginner | Dictionaries, `for` loop, score counting, percentages | Command-line quiz that asks five questions, checks each answer, and ends with a score, a percentage and a message. |
+| [Multiplication Table](beginner/multiplication-table/) | Beginner | Nested loops, `range()`, menus, formatted columns | Command-line menu program that prints one multiplication table, all tables from 1 to 10, or a multiplication grid of a chosen size. |
 
 ## Skills & Concepts
 
@@ -51,7 +52,7 @@ This section lists only concepts that are demonstrated by a project in this repo
 - **Program state:** counters, flags, and a value kept across rounds
 - **Dictionaries:** storing question and answer pairs and looping over them with `.items()`
 - **Edge cases:** checking special cases (such as a vertical line or a zero divisor) before dividing
-- **Formatted output:** f-strings and number formatting
+- **Formatted output:** f-strings and number formatting, fixed column widths
 
 ## Repository Structure
 
