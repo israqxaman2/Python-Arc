@@ -44,7 +44,7 @@ python bill_splitter.py
 Enter total bill amount: 100
 Enter tip percentage: 10
 Enter total number of people: 4
-s there a service charge? (yes/no): no
+Is there a service charge? (yes/no): no
 Bill subtotal: $100.00
 Tip: $10.00
 Service charge: $0.00
@@ -59,7 +59,7 @@ Please enter a number like, 50 or 12.5!
 Enter total bill amount: 200
 Enter tip percentage: 0
 Enter total number of people: 3
-s there a service charge? (yes/no): yes
+Is there a service charge? (yes/no): yes
 Enter the service charge percentage (0–100): 5
 Bill subtotal: $200.00
 Tip: $0.00
@@ -71,7 +71,6 @@ Each person pays: $70.00
 ## Known limitations and possible improvements
 
 - The program runs for one bill and then stops. It has no "split another bill?" loop.
-- The service charge prompt is missing a letter: it prints `s there a service charge?` instead of `Is there a service charge?`.
 - If you type an invalid service charge percentage, the program goes back and asks the yes/no question again instead of just asking for the percentage again.
 - The tip and the service charge are both calculated on the bill subtotal. The service charge is not added before the tip is worked out.
 - Amounts are only rounded when they are printed, so the shares can add up to a cent or two off the total. For example, 120.00 split 7 ways prints `$17.14` each, which is `$119.98` in total.

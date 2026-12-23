@@ -3,7 +3,7 @@ def main():
     bill = get_number("Enter total bill amount: ")
     tip = get_percent("Enter tip percentage: ")
     people = get_people_count("Enter total number of people: ")
-    charge = get_service("s there a service charge? (yes/no): ")
+    charge = get_service("Is there a service charge? (yes/no): ")
     person, total, bill, tip, charge = calculate_split(bill, tip, people, charge)
     print_summary(bill, tip, charge, person, total)
 def get_number(prompt):
