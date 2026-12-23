@@ -38,6 +38,7 @@ Each project links to its own folder and README.
 | [Random Password Generator](beginner/random-password-generator/) | Beginner | `random.choice()`, `for` loop, string building, input validation | Command-line program that generates a random password of a chosen length, with optional numbers and symbols, until you quit. |
 | [Quiz Game](beginner/quiz-game/) | Beginner | Dictionaries, `for` loop, score counting, percentages | Command-line quiz that asks five questions, checks each answer, and ends with a score, a percentage and a message. |
 | [Multiplication Table](beginner/multiplication-table/) | Beginner | Nested loops, `range()`, menus, formatted columns | Command-line menu program that prints one multiplication table, all tables from 1 to 10, or a multiplication grid of a chosen size. |
+| [Bill Splitter](beginner/bill-splitter/) | Beginner | Functions, parameters, return values, `try` / `except`, input validation | Command-line program that splits a restaurant bill between friends, adding a tip percentage and an optional service charge. |
 
 ## Skills & Concepts
 
@@ -48,6 +49,8 @@ This section lists only concepts that are demonstrated by a project in this repo
 - **Control flow:** `if` / `elif` / `else`, nested conditions, `match` / `case`
 - **Loops:** `while` loop with `break` and `continue`, nested loops, `for` loop with `range()`
 - **Input validation:** rejecting invalid values with conditions, checking with `isdigit()` before converting
+- **Functions:** defining functions with parameters, returning one or several values and unpacking them, a `main()` function that calls the others
+- **Error handling:** `try` / `except ValueError` around `float()` so bad input is caught instead of crashing
 - **Random numbers:** `random.randint()`, `random.choice()`
 - **Program state:** counters, flags, and a value kept across rounds
 - **Dictionaries:** storing question and answer pairs and looping over them with `.items()`
